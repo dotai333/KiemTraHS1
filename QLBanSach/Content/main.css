@@ -1,0 +1,50 @@
+﻿body {
+}
+
+.price {
+   color:#ff0000;
+   font-weight:bold;
+}
+.pager-sach table {
+    margin: 0 auto;
+    border-collapse: separate;
+    border-spacing: 6px 0;
+}
+
+.pager-sach td {
+    padding: 0;
+    border: none;
+    background: transparent;
+}
+
+.pager-sach a,
+.pager-sach span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 34px;
+    height: 34px;
+    padding: 0 10px;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.pager-sach a {
+    background-color: #ffffff;
+    color: #1d4ed8;
+    border: 1px solid #bfdbfe;
+}
+
+    .pager-sach a:hover {
+        background-color: #eff6ff;
+        color: #1e40af;
+    }
+
+.pager-sach span {
+    background-color: #ffffff;
+    color: #0f172a;
+    border: 2px solid #ffffff;
+    box-shadow: 0 0 0 2px #1d4ed8;
+}
